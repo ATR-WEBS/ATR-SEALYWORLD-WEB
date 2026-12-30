@@ -1,0 +1,1 @@
+var e=()=>history.state?.vista||{};function t(e){history.replaceState({...history.state,vista:e},``)}var n=()=>!!history.state?.interna||history.length>1&&document.referrer.startsWith(location.origin+`/ATR-SEALYWORLD-WEB`);export{n,e as r,t};
